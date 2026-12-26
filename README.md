@@ -14,7 +14,7 @@ I help small teams deploy and secure websites on Linux servers, with reproducibl
 
 ### Featured project
 
-**Cloud Deployment and Server Hardening — Portfolio Website on AWS**
+**[Cloud Deployment and Server Hardening — Portfolio Website on AWS](https://github.com/Whtehat/aws-docker-portfolio-deployment)**
 
 AWS EC2 · Ubuntu Linux · Docker · Nginx · Bash · Cron · UFW · Git · HTML/CSS
 
@@ -22,7 +22,7 @@ AWS EC2 · Ubuntu Linux · Docker · Nginx · Bash · Cron · UFW · Git · HTML
 - Added a server-hardening baseline: SSH key-only access, root and password login disabled, UFW firewall rules and unattended security updates
 - Automated deployment, health checks and timestamped backups with Bash and cron
 - Verified live on 26 December 2026: EC2 Running with 3/3 checks passed, Docker container up 9 days, UFW active and Nginx returning HTTP 200 OK
-- Documented the deployment with blurred proof screenshots in the Featured section of my LinkedIn profile
+- Documented the deployment with blurred proof screenshots in the [project repository](https://github.com/Whtehat/aws-docker-portfolio-deployment) and the Featured section of my LinkedIn profile
 
 ### Tools
 
